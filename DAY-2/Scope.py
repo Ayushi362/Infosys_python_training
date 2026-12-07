@@ -24,3 +24,32 @@ def func():
 func()
 func()
 print(score)
+
+#nested function
+def outer():
+  x=10
+  def inner():
+    y=5
+    print(x+y)
+  inner()
+outer()
+
+def outer1():
+  msg="it is outer function"
+  def inner1():
+    print(msg)
+  inner1()
+outer1()
+
+
+#nonlocal keyword
+def outer():
+  c=0
+  def inner():
+    nonlocal c
+    c+=1
+    print("inner c:", c)
+  inner()
+  inner()
+  print("outer c:", c)
+outer()
